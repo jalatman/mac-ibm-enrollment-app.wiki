@@ -10,7 +10,7 @@ a) If you have selected a storyboard and do not see the document outline, you ca
 b) This button will take you to the attributes inspector. 
 
 ### Changing the Application name
-a) Select the Main.storyboard in the project directory located in the /enrollment/Views subdirectory and edit the entries in the document outline for the Application Scene highlighted by arrows in the following screen shot. You can select the each item one at a time in the document outline, and in the attribute inspector, change the "Title" value:
+a) Select the Main.storyboard in the project directory located in the /enrollment/Views subdirectory and edit the entries in the document outline for the Application Scene highlighted by arrows in the following screen shot. You can select each item one at a time in the document outline, and in the attribute inspector, change the "Title" value:
 
 ![](https://github.com/jalatman/mac-ibm-enrollment-app/blob/master/images/wiki/naming/manual1.png)
 
