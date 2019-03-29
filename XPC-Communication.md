@@ -18,7 +18,7 @@ This should create anchor keys in both the Info.plist for the app and -Info.plis
 
 ``` ./SMJobBlessUtil.py check /the/path/to/a/buildCopyOfYourApp```
 
-A blank return means success, but generally we are looking to see that no messages are present for a certificate mismatch. You can also see the anchor keys present in Xcode by looking at the corresponding  property lists.
+A blank return means success, but generally, we are looking to see that no messages are present for a certificate mismatch. You can also see the anchor keys present in Xcode by looking at the corresponding property lists.
 
 from enrollment.app Info.plist:
 ![Main Application Info.plist](https://github.com/jalatman/mac-ibm-enrollment-app/blob/master/images/wiki/xpc/appPlistAnchors.png)
